@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1000011495">
+<foreignObject x="-8" y="-8" width="60" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_0_0_44_clip_path);height:100%;width:100%"></div></foreignObject><g id="image 12" data-figma-bg-blur-radius="8">
+<rect width="44" height="44" rx="22" fill="#0F1525" fill-opacity="0.35"/>
+<rect x="0.5" y="0.5" width="43" height="43" rx="21.5" stroke="url(#paint0_linear_0_44)"/>
+</g>
+<path id="Union" d="M23 21H28V23H23V28H21V23H16V21H21V16H23V21Z" fill="#F8B951"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_44_clip_path" transform="translate(8 8)"><rect x="0.5" y="0.5" width="43" height="43" rx="21.5"/>
+</clipPath><linearGradient id="paint0_linear_0_44" x1="6.05" y1="7.7" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE28C" stop-opacity="0.8"/>
+<stop offset="0.384615" stop-color="white" stop-opacity="0.2"/>
+</linearGradient>
+</defs>
+</svg>

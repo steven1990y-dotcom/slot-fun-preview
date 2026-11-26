@@ -1,0 +1,48 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="52" height="20" viewBox="0 0 52 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="IMG">
+<path id="Vector" opacity="0.5" d="M27.5 18.5C39.3741 18.5 49 15.366 49 11.5C49 7.63401 39.3741 4.5 27.5 4.5C15.6259 4.5 6 7.63401 6 11.5C6 15.366 15.6259 18.5 27.5 18.5Z" fill="black"/>
+<g id="Group">
+<path id="Vector_2" d="M18.5 1.5H12.5C11.9477 1.5 11.5 1.94772 11.5 2.5V4C11.5 4.55228 11.9477 5 12.5 5H18.5C19.0523 5 19.5 4.55228 19.5 4V2.5C19.5 1.94772 19.0523 1.5 18.5 1.5Z" fill="#0A0C10" stroke-width="0.5" stroke="#3B4148"/>
+<path id="Vector_3" d="M18.5 15H12.5C11.9477 15 11.5 15.4477 11.5 16V17.5C11.5 18.0523 11.9477 18.5 12.5 18.5H18.5C19.0523 18.5 19.5 18.0523 19.5 17.5V16C19.5 15.4477 19.0523 15 18.5 15Z" fill="#0A0C10" stroke-width="0.5" stroke="#3B4148"/>
+<path id="Vector_4" d="M42.5 1.5H37.5C36.9477 1.5 36.5 1.94772 36.5 2.5V4C36.5 4.55228 36.9477 5 37.5 5H42.5C43.0523 5 43.5 4.55228 43.5 4V2.5C43.5 1.94772 43.0523 1.5 42.5 1.5Z" fill="#0A0C10" stroke-width="0.5" stroke="#3B4148"/>
+<path id="Vector_5" d="M42.5 15H37.5C36.9477 15 36.5 15.4477 36.5 16V17.5C36.5 18.0523 36.9477 18.5 37.5 18.5H42.5C43.0523 18.5 43.5 18.0523 43.5 17.5V16C43.5 15.4477 43.0523 15 42.5 15Z" fill="#0A0C10" stroke-width="0.5" stroke="#3B4148"/>
+</g>
+<path id="Vector_6" d="M9 5L17.5 3.5L38 4L46 6.5L48 10L46 13.5L38 16L17.5 16.5L9 15L7 12V8L9 5Z" fill="url(#paint0_linear_0_66)" stroke-width="0.75" stroke="#8A5519"/>
+<path id="Vector_7" d="M11 6L19 4.5L38 5L45 7.5" stroke-width="0.75" stroke="#FFF0BC"/>
+<path id="Vector_8" d="M11 14L19 15.5L38 15L45 12.5" stroke-width="0.75" stroke="#8B5A23"/>
+<path id="Vector_9" d="M8.5 7H11.5V13H8.5V7Z" fill="#272C32"/>
+<path id="Vector_10" d="M13.5 6H19.5V14H13.5V6Z" fill="#4D422D"/>
+<g id="Vector_11">
+<path d="M14.5 7H18.5ZM14.5 8.5H18.5ZM14.5 10H18.5ZM14.5 11.5H18.5ZM14.5 13H18.5Z" fill="black"/>
+<path d="M14.5 7H18.5M14.5 8.5H18.5M14.5 10H18.5M14.5 11.5H18.5M14.5 13H18.5" stroke-width="0.75" stroke="#211D17"/>
+</g>
+<path id="Vector_12" d="M22 5.5L31 6L36 9V11L31 14L22 14.5L24 10L22 5.5Z" fill="#17232B" stroke-width="0.5" stroke="#A67B32"/>
+<path id="Vector_13" d="M25 6L30.5 6.5L34 8.5H24.5L25 6Z" fill="#7C9EA5"/>
+<path id="Vector_14" d="M24.5 11.5H34L30.5 13.5L25 14L24.5 11.5Z" fill="#385565"/>
+<path id="Vector_15" d="M24.5 8.5H34V11.5H24.5V8.5Z" fill="#182C3B"/>
+<path id="Vector_16" d="M37.5 5.5L40.5 6L42.5 9H37L37.5 5.5ZM37 11H42.5L40.5 14L37.5 14.5L37 11Z" fill="#DCA02C"/>
+<path id="Vector_17" d="M37.5 8.5H44V11.5H37.5V8.5Z" fill="#FFF0BF"/>
+<path id="Vector_18" d="M39 9H41.5L40 11H39L40.5 9.5H39V9Z" fill="#4E3A20"/>
+<path id="Vector_19" d="M44 6.5L46 7.5L46.5 9L44.5 8.5L44 6.5ZM44.5 11.5L46.5 11L46 12.5L44 13.5L44.5 11.5Z" fill="#FFF4C6"/>
+<path id="Vector_20" d="M7.5 5.5H10V8H7.5V5.5ZM7.5 12H10V14.5H7.5V12Z" fill="#C7472F"/>
+<path id="Vector_21" d="M6.5 3.5H9V16.5H6.5V3.5Z" fill="#252C32" stroke-width="0.5" stroke="#626971"/>
+<g id="Vector_22">
+<path d="M5.5 4H10ZM5.5 16H10Z" fill="black"/>
+<path d="M5.5 4H10M5.5 16H10" stroke="#D5A33A"/>
+</g>
+<path id="Vector_23" d="M45.5 8H47V12H45.5" stroke-width="0.5" stroke="#553B22"/>
+<g id="Vector_24">
+<path d="M11 9H7ZM11 11H7Z" fill="black"/>
+<path d="M11 9H7M11 11H7" stroke="#B4A181"/>
+</g>
+<path id="Vector_25" d="M22 4H25V5.5H22V4ZM22 14.5H25V16H22V14.5Z" fill="#30343B"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_66" x1="7" y1="3.5" x2="7" y2="16.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFE29A"/>
+<stop offset="0.25" stop-color="#FBC54F"/>
+<stop offset="0.7" stop-color="#E7A32C"/>
+<stop offset="1" stop-color="#A96C1D"/>
+</linearGradient>
+</defs>
+</svg>

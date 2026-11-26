@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="108" viewBox="0 0 128 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Soft halo and accent arcs">
+<path id="Vector" d="M64 100C96.0325 100 122 79.8528 122 55C122 30.1472 96.0325 10 64 10C31.9675 10 6 30.1472 6 55C6 79.8528 31.9675 100 64 100Z" fill="url(#paint0_radial_0_8)"/>
+<path id="Vector_2" d="M24 74C19.8161 64.4663 19.2332 53.7385 22.3596 43.8077C25.486 33.8768 32.1092 25.4175 41 20M87 21C95.253 26.4943 101.354 34.6717 104.269 44.1479C107.185 53.624 106.737 63.8166 103 73" stroke="#F8B951" stroke-opacity="0.42"/>
+<path id="Vector_3" d="M18 39L19.8 43.2L24 45L19.8 46.8L18 51L16.2 46.8L12 45L16.2 43.2L18 39Z" fill="#F8B951" fill-opacity="0.7"/>
+<path id="Vector_4" d="M110 32C111.105 32 112 31.1046 112 30C112 28.8954 111.105 28 110 28C108.895 28 108 28.8954 108 30C108 31.1046 108.895 32 110 32Z" fill="#F8B951" fill-opacity="0.65"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_8" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(64 55) scale(58 45)">
+<stop stop-color="#F8B951" stop-opacity="0.18"/>
+<stop offset="1" stop-color="#F8B951" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

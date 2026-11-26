@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 427323253">
+<mask id="stroke0_0_25" fill="white">
+<path d="M0 0H5.33333L16 16H10.6667L0 0Z"/>
+</mask>
+<path id="Rectangle 123" d="M0 0H5.33333L16 16H10.6667L0 0Z" stroke-width="3" stroke="white" mask="url(#stroke0_0_25)"/>
+<g id="Subtract">
+<path d="M7.14941 9.95605L1.77734 16H0L6.4541 8.73828L7.14941 9.95605ZM16 0L9.52637 7.28125L8.84277 6.05078L14.2227 0H16Z" fill="white"/>
+<mask id="stroke1_0_25" fill="white">
+<path d="M7.14941 9.95605L1.77734 16H0L6.4541 8.73828L7.14941 9.95605ZM16 0L9.52637 7.28125L8.84277 6.05078L14.2227 0H16Z"/>
+</mask>
+<path d="M7.14941 9.95605L1.77734 16H0L6.4541 8.73828L7.14941 9.95605ZM16 0L9.52637 7.28125L8.84277 6.05078L14.2227 0H16Z" stroke-width="1.77778" stroke="white" mask="url(#stroke1_0_25)"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,49 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="100" height="140" viewBox="0 0 100 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1321317284">
+<g id="Rectangle 922860">
+<path d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z" fill="#010101"/>
+<mask id="stroke0_0_93" fill="white">
+<path d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z"/>
+</mask>
+<path d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z" stroke-width="10" stroke-linejoin="round" stroke="url(#paint0_linear_0_93)" mask="url(#stroke0_0_93)"/>
+</g>
+<mask id="stroke1_0_93" fill="white">
+<path d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z"/>
+</mask>
+<path id="Rectangle 922861" d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z" stroke-width="8" stroke-linejoin="round" stroke="#010101" mask="url(#stroke1_0_93)"/>
+<mask id="stroke2_0_93" fill="white">
+<path d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z"/>
+</mask>
+<path id="Rectangle 922863" d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z" stroke-width="3" stroke="url(#paint1_linear_0_93)" mask="url(#stroke2_0_93)"/>
+<path id="Rectangle 922862" d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z" fill="url(#paint2_linear_0_93)"/>
+<g id="Mask group">
+<mask id="mask0_0_93" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="139">
+<path id="Rectangle 922864" d="M100 0H0V108.623C0 116.366 5.54482 122.998 13.1656 124.37L90.5828 138.305C95.4894 139.188 100 135.417 100 130.431L100 0Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_93)">
+<g id="Vector 960" filter="url(#filter0_f_0_93)">
+<path d="M43.1192 120.214L-24.7545 87.1502L-29.0526 174.044L128.754 181.85L131.587 124.59L43.1192 120.214Z" fill="#87B8FC" fill-opacity="0.65"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_93" x="-79.0526" y="37.1502" width="260.639" height="194.7" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="25" result="effect1_foregroundBlur_0_93"/>
+</filter>
+<linearGradient id="paint0_linear_0_93" x1="50" y1="-20" x2="50" y2="140" gradientUnits="userSpaceOnUse">
+<stop offset="0.139423" stop-color="#CDD8F1" stop-opacity="0"/>
+<stop offset="1" stop-color="#CDD8F1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_93" x1="50" y1="-20" x2="50" y2="140" gradientUnits="userSpaceOnUse">
+<stop offset="0.25" stop-color="#CDD8F1" stop-opacity="0"/>
+<stop offset="1" stop-color="#CDD8F1"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_93" x1="50" y1="0" x2="50" y2="140" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A9C4FF" stop-opacity="0"/>
+<stop offset="1" stop-color="#A9C4FF" stop-opacity="0.2"/>
+</linearGradient>
+</defs>
+</svg>

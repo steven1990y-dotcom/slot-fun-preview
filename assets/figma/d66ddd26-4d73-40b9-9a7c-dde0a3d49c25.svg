@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="220" height="112" viewBox="0 0 220 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Reward halo" clip-path="url(#clip0_0_17)">
+<path id="Vector" d="M110 112C170.751 112 220 86.9279 220 56C220 25.0721 170.751 0 110 0C49.2487 0 0 25.0721 0 56C0 86.9279 49.2487 112 110 112Z" fill="url(#paint0_radial_0_17)"/>
+<path id="Vector_2" d="M52 32L54 37L59 39L54 41L52 46L50 41L45 39L50 37L52 32Z" fill="#F8B951" fill-opacity="0.8"/>
+<path id="Vector_3" d="M168 68C169.105 68 170 67.1046 170 66C170 64.8954 169.105 64 168 64C166.895 64 166 64.8954 166 66C166 67.1046 166.895 68 168 68Z" fill="#F8B951" fill-opacity="0.6"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_0_17" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 56) scale(110 56)">
+<stop stop-color="#F8B951" stop-opacity="0.18"/>
+<stop offset="1" stop-color="#F8B951" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="clip0_0_17">
+<rect width="220" height="112" fill="white"/>
+</clipPath>
+</defs>
+</svg>

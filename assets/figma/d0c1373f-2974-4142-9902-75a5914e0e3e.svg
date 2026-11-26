@@ -1,0 +1,50 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="116" height="162" viewBox="0 0 116 162" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Group 1321317279">
+<g id="Rectangle 922853">
+<use xlink:href="#stroke0_0_111" fill="#0F1525"/>
+<mask id="stroke1_0_111" fill="white">
+<use xlink:href="#stroke0_0_111"/>
+</mask>
+<path d="M0 0H116V129.105C116 133.896 113.15 138.228 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z" stroke-width="10" stroke-linejoin="round" stroke="url(#paint0_linear_0_111)" mask="url(#stroke1_0_111)"/>
+</g>
+<mask id="stroke2_0_111" fill="white">
+<path d="M0 0H116V129.105C116 133.896 113.15 138.229 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z"/>
+</mask>
+<path id="Rectangle 922858" d="M0 0H116V129.105C116 133.896 113.15 138.228 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z" stroke-width="8" stroke-linejoin="round" stroke="#0F1525" mask="url(#stroke2_0_111)"/>
+<mask id="stroke3_0_111" fill="white">
+<path d="M0 0H116V129.105C116 133.896 113.15 138.229 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z"/>
+</mask>
+<path id="Rectangle 922857" d="M0 0H116V129.105C116 133.896 113.15 138.228 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z" stroke-width="3" stroke="url(#paint1_linear_0_111)" mask="url(#stroke3_0_111)"/>
+<path id="Rectangle 922859" d="M0 0H116V129.105C116 133.896 113.15 138.229 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z" fill="url(#paint2_linear_0_111)"/>
+<g id="Mask group">
+<mask id="mask0_0_111" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="116" height="161">
+<path id="Rectangle 922860" d="M0 0H116V129.105C116 133.896 113.15 138.229 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_111)">
+<g id="Vector 959" filter="url(#filter0_f_0_111)">
+<path d="M47.591 145.56L-64 102V178.51L48.376 197L176.95 167.671L181 102L69.409 145.56C62.3941 148.299 54.6059 148.299 47.591 145.56Z" fill="#FFE75F" fill-opacity="0.65"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_111" x="-124" y="42" width="365" height="215" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="30" result="effect1_foregroundBlur_0_111"/>
+</filter>
+<linearGradient id="paint0_linear_0_111" x1="58" y1="-20" x2="58" y2="162" gradientUnits="userSpaceOnUse">
+<stop offset="0.139423" stop-color="#FFE495" stop-opacity="0"/>
+<stop offset="1" stop-color="#FFE495"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_111" x1="58" y1="-20" x2="58" y2="162" gradientUnits="userSpaceOnUse">
+<stop offset="0.25" stop-color="#FFE495" stop-opacity="0"/>
+<stop offset="1" stop-color="#FFE495"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_111" x1="58" y1="0" x2="58" y2="162" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFCD20" stop-opacity="0"/>
+<stop offset="1" stop-color="#FFCD20" stop-opacity="0.2"/>
+</linearGradient>
+<path id="stroke0_0_111" d="M0 0H116V129.105C116 133.896 113.15 138.229 108.75 140.125L62.7499 159.953C59.7181 161.259 56.2819 161.259 53.25 159.953L7.25004 140.125C2.8501 138.228 0 133.896 0 129.105V0Z"/>
+</defs>
+</svg>

@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1321317438">
+<foreignObject x="-8" y="-8" width="56" height="56"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_0_0_112_clip_path);height:100%;width:100%"></div></foreignObject><g id="Ellipse 1670" data-figma-bg-blur-radius="8">
+<circle cx="20" cy="20" r="20" fill="white" fill-opacity="0.05"/>
+<circle cx="20" cy="20" r="19.5" stroke="white" stroke-opacity="0.35"/>
+</g>
+<g id="Mask group">
+<mask id="mask0_0_112" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="8" y="8" width="24" height="24">
+<rect id="Rectangle 923012" x="8" y="8" width="24" height="24" fill="#D9D9D9"/>
+</mask>
+<g mask="url(#mask0_0_112)">
+<path id="Star 2" d="M19.0861 11.0573C19.438 10.2652 20.562 10.2652 20.9139 11.0573L22.7975 15.2976C22.9428 15.6247 23.2518 15.8492 23.6077 15.8863L28.2226 16.3674C29.0846 16.4573 29.432 17.5263 28.7874 18.1057L25.3367 21.2075C25.0706 21.4467 24.9525 21.81 25.0272 22.1599L25.9958 26.6976C26.1767 27.5452 25.2672 28.206 24.5171 27.772L20.5007 25.4487C20.191 25.2695 19.809 25.2695 19.4993 25.4487L15.4829 27.772C14.7328 28.206 13.8233 27.5452 14.0042 26.6976L14.9728 22.1599C15.0475 21.81 14.9294 21.4467 14.6633 21.2075L11.2126 18.1057C10.568 17.5263 10.9154 16.4573 11.7774 16.3674L16.3923 15.8863C16.7482 15.8492 17.0572 15.6247 17.2025 15.2976L19.0861 11.0573Z" fill="#F8B951"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_112_clip_path" transform="translate(8 8)"><circle cx="20" cy="20" r="20"/>
+</clipPath></defs>
+</svg>
